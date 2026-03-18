@@ -149,3 +149,138 @@ WHERE [a].[NormalizedUserName] = @__normalizedUserName_0
 2026-03-18 18:44:37.389 +01:00 [INF] Executed endpoint 'P7CreateRestApi.Controllers.LoginController.Login (P7CreateRestApi)'
 2026-03-18 18:44:37.391 +01:00 [INF] Outgoing response: 200 for POST /Login/login at "2026-03-18T17:44:37.3914413Z"
 2026-03-18 18:44:37.395 +01:00 [INF] Request finished HTTP/2 POST https://localhost:7210/Login/login - 200 null application/json; charset=utf-8 262.7849ms
+2026-03-18 19:06:32.303 +01:00 [INF] User profile is available. Using 'C:\Users\sophi\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-03-18 19:06:33.330 +01:00 [INF] Executed DbCommand (38ms) [Parameters=[@__normalizedName_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @__normalizedName_0
+2026-03-18 19:06:33.385 +01:00 [INF] Executed DbCommand (1ms) [Parameters=[@__normalizedName_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @__normalizedName_0
+2026-03-18 19:06:33.395 +01:00 [INF] Executed DbCommand (2ms) [Parameters=[@__normalizedUserName_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[Fullname], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedUserName] = @__normalizedUserName_0
+2026-03-18 19:06:33.743 +01:00 [INF] Now listening on: https://localhost:7210
+2026-03-18 19:06:33.744 +01:00 [INF] Now listening on: http://localhost:5267
+2026-03-18 19:06:33.824 +01:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-18 19:06:33.825 +01:00 [INF] Hosting environment: Development
+2026-03-18 19:06:33.825 +01:00 [INF] Content root path: C:\Users\sophi\Desktop\ALTERNANCE\Projet_7\P7CreateRestApi
+2026-03-18 19:06:34.369 +01:00 [INF] Request starting HTTP/2 GET https://localhost:7210/swagger - null null
+2026-03-18 19:06:34.550 +01:00 [INF] Request finished HTTP/2 GET https://localhost:7210/swagger - 301 0 null 188.6685ms
+2026-03-18 19:06:34.562 +01:00 [INF] Request starting HTTP/2 GET https://localhost:7210/swagger/index.html - null null
+2026-03-18 19:06:34.610 +01:00 [INF] Request finished HTTP/2 GET https://localhost:7210/swagger/index.html - 200 null text/html;charset=utf-8 48.127ms
+2026-03-18 19:06:34.628 +01:00 [INF] Request starting HTTP/2 GET https://localhost:7210/_framework/aspnetcore-browser-refresh.js - null null
+2026-03-18 19:06:34.632 +01:00 [INF] Request starting HTTP/2 GET https://localhost:7210/_vs/browserLink - null null
+2026-03-18 19:06:34.643 +01:00 [INF] Request finished HTTP/2 GET https://localhost:7210/_framework/aspnetcore-browser-refresh.js - 200 16515 application/javascript; charset=utf-8 14.8013ms
+2026-03-18 19:06:34.700 +01:00 [INF] Request finished HTTP/2 GET https://localhost:7210/_vs/browserLink - 200 null text/javascript; charset=UTF-8 68.6617ms
+2026-03-18 19:06:34.743 +01:00 [INF] Request starting HTTP/2 GET https://localhost:7210/swagger/v1/swagger.json - null null
+2026-03-18 19:06:34.765 +01:00 [INF] Request finished HTTP/2 GET https://localhost:7210/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 21.7527ms
+2026-03-18 19:07:19.060 +01:00 [INF] User profile is available. Using 'C:\Users\sophi\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-03-18 19:07:20.011 +01:00 [INF] Executed DbCommand (36ms) [Parameters=[@__normalizedName_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @__normalizedName_0
+2026-03-18 19:07:20.066 +01:00 [INF] Executed DbCommand (1ms) [Parameters=[@__normalizedName_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @__normalizedName_0
+2026-03-18 19:07:20.076 +01:00 [INF] Executed DbCommand (2ms) [Parameters=[@__normalizedUserName_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[Fullname], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedUserName] = @__normalizedUserName_0
+2026-03-18 19:07:20.346 +01:00 [INF] Now listening on: https://localhost:7210
+2026-03-18 19:07:20.347 +01:00 [INF] Now listening on: http://localhost:5267
+2026-03-18 19:07:20.429 +01:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-18 19:07:20.430 +01:00 [INF] Hosting environment: Development
+2026-03-18 19:07:20.430 +01:00 [INF] Content root path: C:\Users\sophi\Desktop\ALTERNANCE\Projet_7\P7CreateRestApi
+2026-03-18 19:07:20.824 +01:00 [INF] Request starting HTTP/2 GET https://localhost:7210/swagger - null null
+2026-03-18 19:07:20.936 +01:00 [INF] Request finished HTTP/2 GET https://localhost:7210/swagger - 301 0 null 119.6025ms
+2026-03-18 19:07:20.949 +01:00 [INF] Request starting HTTP/2 GET https://localhost:7210/swagger/index.html - null null
+2026-03-18 19:07:20.998 +01:00 [INF] Request finished HTTP/2 GET https://localhost:7210/swagger/index.html - 200 null text/html;charset=utf-8 48.9786ms
+2026-03-18 19:07:21.021 +01:00 [INF] Request starting HTTP/2 GET https://localhost:7210/_framework/aspnetcore-browser-refresh.js - null null
+2026-03-18 19:07:21.022 +01:00 [INF] Request starting HTTP/2 GET https://localhost:7210/_vs/browserLink - null null
+2026-03-18 19:07:21.027 +01:00 [INF] Request finished HTTP/2 GET https://localhost:7210/_framework/aspnetcore-browser-refresh.js - 200 16515 application/javascript; charset=utf-8 5.9386ms
+2026-03-18 19:07:21.056 +01:00 [INF] Request finished HTTP/2 GET https://localhost:7210/_vs/browserLink - 200 null text/javascript; charset=UTF-8 33.9774ms
+2026-03-18 19:07:21.121 +01:00 [INF] Request starting HTTP/2 GET https://localhost:7210/swagger/v1/swagger.json - null null
+2026-03-18 19:07:21.135 +01:00 [INF] Request finished HTTP/2 GET https://localhost:7210/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 14.3011ms
+2026-03-18 19:07:35.226 +01:00 [INF] Request starting HTTP/2 POST https://localhost:7210/Login/login - application/json 53
+2026-03-18 19:07:35.230 +01:00 [INF] Incoming request: POST /Login/login from 127.0.0.1 at "2026-03-18T18:07:35.2297426Z"
+2026-03-18 19:07:35.274 +01:00 [INF] Executing endpoint 'P7CreateRestApi.Controllers.LoginController.Login (P7CreateRestApi)'
+2026-03-18 19:07:35.290 +01:00 [INF] Route matched with {action = "Login", controller = "Login"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(P7CreateRestApi.Models.LoginModel) on controller P7CreateRestApi.Controllers.LoginController (P7CreateRestApi).
+2026-03-18 19:07:35.321 +01:00 [INF] Login attempt for user: admin
+2026-03-18 19:07:35.355 +01:00 [INF] Executed DbCommand (2ms) [Parameters=[@__normalizedUserName_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[Fullname], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedUserName] = @__normalizedUserName_0
+2026-03-18 19:07:35.429 +01:00 [INF] User admin logged in successfully
+2026-03-18 19:07:35.436 +01:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`1[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-03-18 19:07:35.442 +01:00 [INF] Executed action P7CreateRestApi.Controllers.LoginController.Login (P7CreateRestApi) in 149.2557ms
+2026-03-18 19:07:35.443 +01:00 [INF] Executed endpoint 'P7CreateRestApi.Controllers.LoginController.Login (P7CreateRestApi)'
+2026-03-18 19:07:35.445 +01:00 [INF] Outgoing response: 200 for POST /Login/login at "2026-03-18T18:07:35.4450196Z"
+2026-03-18 19:07:35.448 +01:00 [INF] Request finished HTTP/2 POST https://localhost:7210/Login/login - 200 null application/json; charset=utf-8 222.7995ms
+2026-03-18 19:07:44.470 +01:00 [INF] Request starting HTTP/2 GET https://localhost:7210/api/BidList - null null
+2026-03-18 19:07:44.472 +01:00 [INF] Incoming request: GET /api/BidList from 127.0.0.1 at "2026-03-18T18:07:44.4723782Z"
+2026-03-18 19:07:44.477 +01:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-03-18 19:07:44.481 +01:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-03-18 19:07:44.482 +01:00 [INF] Outgoing response: 401 for GET /api/BidList at "2026-03-18T18:07:44.4825641Z"
+2026-03-18 19:07:44.483 +01:00 [INF] Request finished HTTP/2 GET https://localhost:7210/api/BidList - 401 0 null 13.1254ms
+2026-03-18 19:07:56.218 +01:00 [INF] Request starting HTTP/2 GET https://localhost:7210/api/BidList - null null
+2026-03-18 19:07:56.220 +01:00 [INF] Incoming request: GET /api/BidList from 127.0.0.1 at "2026-03-18T18:07:56.2206515Z"
+2026-03-18 19:07:56.222 +01:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-03-18 19:07:56.223 +01:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-03-18 19:07:56.223 +01:00 [INF] Outgoing response: 401 for GET /api/BidList at "2026-03-18T18:07:56.2239363Z"
+2026-03-18 19:07:56.224 +01:00 [INF] Request finished HTTP/2 GET https://localhost:7210/api/BidList - 401 0 null 6.162ms
+2026-03-18 19:07:57.393 +01:00 [INF] Request starting HTTP/2 GET https://localhost:7210/api/BidList - null null
+2026-03-18 19:07:57.395 +01:00 [INF] Incoming request: GET /api/BidList from 127.0.0.1 at "2026-03-18T18:07:57.3956696Z"
+2026-03-18 19:07:57.398 +01:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-03-18 19:07:57.399 +01:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-03-18 19:07:57.400 +01:00 [INF] Outgoing response: 401 for GET /api/BidList at "2026-03-18T18:07:57.4001245Z"
+2026-03-18 19:07:57.401 +01:00 [INF] Request finished HTTP/2 GET https://localhost:7210/api/BidList - 401 0 null 7.312ms
+2026-03-18 19:19:41.002 +01:00 [INF] User profile is available. Using 'C:\Users\sophi\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-03-18 19:19:41.931 +01:00 [INF] Executed DbCommand (34ms) [Parameters=[@__normalizedName_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @__normalizedName_0
+2026-03-18 19:19:41.980 +01:00 [INF] Executed DbCommand (1ms) [Parameters=[@__normalizedName_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @__normalizedName_0
+2026-03-18 19:19:41.989 +01:00 [INF] Executed DbCommand (2ms) [Parameters=[@__normalizedUserName_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[Fullname], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedUserName] = @__normalizedUserName_0
+2026-03-18 19:19:42.253 +01:00 [INF] Now listening on: https://localhost:7210
+2026-03-18 19:19:42.253 +01:00 [INF] Now listening on: http://localhost:5267
+2026-03-18 19:19:42.337 +01:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-18 19:19:42.338 +01:00 [INF] Hosting environment: Development
+2026-03-18 19:19:42.339 +01:00 [INF] Content root path: C:\Users\sophi\Desktop\ALTERNANCE\Projet_7\P7CreateRestApi
+2026-03-18 19:19:42.611 +01:00 [INF] Request starting HTTP/2 GET https://localhost:7210/swagger - null null
+2026-03-18 19:19:42.720 +01:00 [INF] Request finished HTTP/2 GET https://localhost:7210/swagger - 301 0 null 115.8377ms
+2026-03-18 19:19:42.736 +01:00 [INF] Request starting HTTP/2 GET https://localhost:7210/swagger/index.html - null null
+2026-03-18 19:19:42.781 +01:00 [INF] Request finished HTTP/2 GET https://localhost:7210/swagger/index.html - 200 null text/html;charset=utf-8 45.6098ms
+2026-03-18 19:19:42.806 +01:00 [INF] Request starting HTTP/2 GET https://localhost:7210/_framework/aspnetcore-browser-refresh.js - null null
+2026-03-18 19:19:42.810 +01:00 [INF] Request starting HTTP/2 GET https://localhost:7210/_vs/browserLink - null null
+2026-03-18 19:19:42.811 +01:00 [INF] Request finished HTTP/2 GET https://localhost:7210/_framework/aspnetcore-browser-refresh.js - 200 16515 application/javascript; charset=utf-8 4.9429ms
+2026-03-18 19:19:42.838 +01:00 [INF] Request finished HTTP/2 GET https://localhost:7210/_vs/browserLink - 200 null text/javascript; charset=UTF-8 27.887ms
+2026-03-18 19:19:42.906 +01:00 [INF] Request starting HTTP/2 GET https://localhost:7210/swagger/v1/swagger.json - null null
+2026-03-18 19:19:42.918 +01:00 [INF] Request finished HTTP/2 GET https://localhost:7210/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 12.2411ms
+2026-03-18 19:20:27.771 +01:00 [INF] Request starting HTTP/2 POST https://localhost:7210/Login/login - application/json 53
+2026-03-18 19:20:27.776 +01:00 [INF] Incoming request: POST /Login/login from 127.0.0.1 at "2026-03-18T18:20:27.7754073Z"
+2026-03-18 19:20:27.814 +01:00 [INF] Executing endpoint 'P7CreateRestApi.Controllers.LoginController.Login (P7CreateRestApi)'
+2026-03-18 19:20:27.837 +01:00 [INF] Route matched with {action = "Login", controller = "Login"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(P7CreateRestApi.Models.LoginModel) on controller P7CreateRestApi.Controllers.LoginController (P7CreateRestApi).
+2026-03-18 19:20:27.907 +01:00 [INF] Login attempt for user: admin
+2026-03-18 19:20:27.943 +01:00 [INF] Executed DbCommand (2ms) [Parameters=[@__normalizedUserName_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[Fullname], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedUserName] = @__normalizedUserName_0
+2026-03-18 19:20:28.019 +01:00 [INF] User admin logged in successfully
+2026-03-18 19:20:28.027 +01:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`1[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-03-18 19:20:28.034 +01:00 [INF] Executed action P7CreateRestApi.Controllers.LoginController.Login (P7CreateRestApi) in 193.5978ms
+2026-03-18 19:20:28.035 +01:00 [INF] Executed endpoint 'P7CreateRestApi.Controllers.LoginController.Login (P7CreateRestApi)'
+2026-03-18 19:20:28.037 +01:00 [INF] Outgoing response: 200 for POST /Login/login at "2026-03-18T18:20:28.0374237Z"
+2026-03-18 19:20:28.041 +01:00 [INF] Request finished HTTP/2 POST https://localhost:7210/Login/login - 200 null application/json; charset=utf-8 270.1728ms
