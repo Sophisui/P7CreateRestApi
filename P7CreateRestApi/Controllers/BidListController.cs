@@ -11,9 +11,8 @@ namespace P7CreateRestApi.Controllers
     public class BidListController : ControllerBase
     {
         private readonly IBidListService _service;
-        private readonly ILogger _logger;
 
-        public BidListController(IBidListService service, ILogger logger)
+        public BidListController(IBidListService service)
         {
             _service = service;
         }

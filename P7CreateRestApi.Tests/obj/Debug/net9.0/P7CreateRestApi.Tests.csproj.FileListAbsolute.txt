@@ -181,3 +181,4 @@ C:\Users\sophi\Desktop\ALTERNANCE\Projet_7\P7CreateRestApi.Tests\obj\Debug\net9.
 C:\Users\sophi\Desktop\ALTERNANCE\Projet_7\P7CreateRestApi.Tests\obj\Debug\net9.0\P7CreateRestApi.Tests.pdb
 C:\Users\sophi\Desktop\ALTERNANCE\Projet_7\P7CreateRestApi.Tests\obj\Debug\net9.0\P7CreateRestApi.Tests.genruntimeconfig.cache
 C:\Users\sophi\Desktop\ALTERNANCE\Projet_7\P7CreateRestApi.Tests\obj\Debug\net9.0\ref\P7CreateRestApi.Tests.dll
+C:\Users\sophi\Desktop\ALTERNANCE\Projet_7\P7CreateRestApi.Tests\obj\Debug\net9.0\P7CreateRestApi.Tests.sourcelink.json

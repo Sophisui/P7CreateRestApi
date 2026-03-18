@@ -2,7 +2,6 @@ using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using P7CreateRestApi.DTO;
 using P7CreateRestApi.Services.Interfaces;
-using Microsoft.AspNetCore.Authorization;
 
 namespace P7CreateRestApi.Controllers
 {

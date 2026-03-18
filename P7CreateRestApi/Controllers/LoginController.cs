@@ -2,7 +2,6 @@ using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.IdentityModel.Tokens;
 using P7CreateRestApi.Domain;
-using P7CreateRestApi.DTO;
 using P7CreateRestApi.Models;
 using System.IdentityModel.Tokens.Jwt;
 using System.Security.Claims;
