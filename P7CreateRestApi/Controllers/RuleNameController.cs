@@ -22,6 +22,8 @@ namespace P7CreateRestApi.Controllers
         public IActionResult Home()
         {
             var ruleNames = _service.GetAll();
+            if (!ruleNames.Any())
+                return NotFound("No RuleNames found");
             return Ok(ruleNames);
         }
 
@@ -40,7 +42,8 @@ namespace P7CreateRestApi.Controllers
         public IActionResult ShowUpdateForm(int id)
         {
             var ruleName = _service.GetById(id);
-            if (ruleName == null) return NotFound();
+            if (ruleName == null)
+                return NotFound($"RuleName with id {id} not found");
             return Ok(ruleName);
         }
 
@@ -51,7 +54,8 @@ namespace P7CreateRestApi.Controllers
             if (!ModelState.IsValid)
                 return BadRequest(ModelState);
             var updated = _service.Update(id, dto);
-            if (updated == null) return NotFound();
+            if (updated == null)
+                return NotFound($"RuleName with id {id} not found");
             return Ok(updated);
         }
 
@@ -59,6 +63,9 @@ namespace P7CreateRestApi.Controllers
         [Route("{id}")]
         public IActionResult DeleteRuleName(int id)
         {
+            var existing = _service.GetById(id);
+            if (existing == null)
+                return NotFound($"RuleName with id {id} not found");
             _service.Delete(id);
             return Ok(_service.GetAll());
         }

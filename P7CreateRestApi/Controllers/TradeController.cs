@@ -22,6 +22,8 @@ namespace P7CreateRestApi.Controllers
         public IActionResult Home()
         {
             var trades = _service.GetAll();
+            if (!trades.Any())
+                return NotFound("No Trades found");
             return Ok(trades);
         }
 
@@ -40,7 +42,8 @@ namespace P7CreateRestApi.Controllers
         public IActionResult ShowUpdateForm(int id)
         {
             var trade = _service.GetById(id);
-            if (trade == null) return NotFound();
+            if (trade == null)
+                return NotFound($"Trade with id {id} not found");
             return Ok(trade);
         }
 
@@ -51,7 +54,8 @@ namespace P7CreateRestApi.Controllers
             if (!ModelState.IsValid)
                 return BadRequest(ModelState);
             var updated = _service.Update(id, dto);
-            if (updated == null) return NotFound();
+            if (updated == null)
+                return NotFound($"Trade with id {id} not found");
             return Ok(updated);
         }
 
@@ -59,6 +63,9 @@ namespace P7CreateRestApi.Controllers
         [Route("{id}")]
         public IActionResult DeleteTrade(int id)
         {
+            var existing = _service.GetById(id);
+            if (existing == null)
+                return NotFound($"Trade with id {id} not found");
             _service.Delete(id);
             return Ok(_service.GetAll());
         }

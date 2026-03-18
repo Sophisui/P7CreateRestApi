@@ -20,7 +20,10 @@ namespace P7CreateRestApi.Controllers
         [HttpGet]
         public ActionResult<IEnumerable<BidListDTO>> GetAll()
         {
-            return Ok(_service.GetAll());
+            var result = _service.GetAll();
+            if (!result.Any())
+                return NotFound("No BidLists found");
+            return Ok(result);
         }
 
         [HttpGet("{id}")]
@@ -28,7 +31,7 @@ namespace P7CreateRestApi.Controllers
         {
             var result = _service.GetById(id);
             if (result == null)
-                return NotFound();
+                return NotFound($"BidList with id {id} not found");
             return Ok(result);
         }
 
@@ -48,13 +51,16 @@ namespace P7CreateRestApi.Controllers
                 return BadRequest(ModelState);
             var updated = _service.Update(id, dto);
             if (updated == null)
-                return NotFound();
+                return NotFound($"BidList with id {id} not found");
             return Ok(updated);
         }
 
         [HttpDelete("{id}")]
         public IActionResult Delete(int id)
         {
+            var existing = _service.GetById(id);
+            if (existing == null)
+                return NotFound($"BidList with id {id} not found");
             _service.Delete(id);
             return NoContent();
         }

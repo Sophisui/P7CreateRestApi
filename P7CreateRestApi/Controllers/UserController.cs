@@ -22,6 +22,8 @@ namespace P7CreateRestApi.Controllers
         public IActionResult Home()
         {
             var users = _service.GetAll();
+            if (!users.Any())
+                return NotFound("No Users found");
             return Ok(users);
         }
 
@@ -40,7 +42,8 @@ namespace P7CreateRestApi.Controllers
         public IActionResult ShowUpdateForm(string id)
         {
             var user = _service.GetByStringId(id);
-            if (user == null) return NotFound($"Invalid user Id: {id}");
+            if (user == null)
+                return NotFound($"User with id {id} not found");
             return Ok(user);
         }
 
@@ -51,7 +54,8 @@ namespace P7CreateRestApi.Controllers
             if (!ModelState.IsValid)
                 return BadRequest(ModelState);
             var updated = _service.UpdateByStringId(id, dto);
-            if (updated == null) return NotFound($"Invalid user Id: {id}");
+            if (updated == null)
+                return NotFound($"User with id {id} not found");
             return Ok(updated);
         }
 
@@ -59,8 +63,9 @@ namespace P7CreateRestApi.Controllers
         [Route("{id}")]
         public IActionResult DeleteUser(string id)
         {
-            var user = _service.GetByStringId(id);
-            if (user == null) return NotFound($"Invalid user Id: {id}");
+            var existing = _service.GetByStringId(id);
+            if (existing == null)
+                return NotFound($"User with id {id} not found");
             _service.DeleteByStringId(id);
             return Ok(_service.GetAll());
         }
@@ -70,6 +75,8 @@ namespace P7CreateRestApi.Controllers
         public ActionResult<List<UserDTO>> GetAllUserArticles()
         {
             var users = _service.GetAll().ToList();
+            if (!users.Any())
+                return NotFound("No Users found");
             return Ok(users);
         }
     }

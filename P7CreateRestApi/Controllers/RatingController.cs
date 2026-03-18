@@ -22,6 +22,8 @@ namespace P7CreateRestApi.Controllers
         public IActionResult Home()
         {
             var ratings = _service.GetAll();
+            if (!ratings.Any())
+                return NotFound("No Ratings found");
             return Ok(ratings);
         }
 
@@ -40,7 +42,8 @@ namespace P7CreateRestApi.Controllers
         public IActionResult ShowUpdateForm(int id)
         {
             var rating = _service.GetById(id);
-            if (rating == null) return NotFound();
+            if (rating == null)
+                return NotFound($"Rating with id {id} not found");
             return Ok(rating);
         }
 
@@ -51,7 +54,8 @@ namespace P7CreateRestApi.Controllers
             if (!ModelState.IsValid)
                 return BadRequest(ModelState);
             var updated = _service.Update(id, dto);
-            if (updated == null) return NotFound();
+            if (updated == null)
+                return NotFound($"Rating with id {id} not found");
             return Ok(updated);
         }
 
@@ -59,6 +63,9 @@ namespace P7CreateRestApi.Controllers
         [Route("{id}")]
         public IActionResult DeleteRating(int id)
         {
+            var existing = _service.GetById(id);
+            if (existing == null)
+                return NotFound($"Rating with id {id} not found");
             _service.Delete(id);
             return Ok(_service.GetAll());
         }
